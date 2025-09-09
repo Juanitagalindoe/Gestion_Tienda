@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${titulo}"></title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body>
+    <h1 th:text="${titulo}"></h1>
+    
+    <form th:action="@{/producto}" th:object="${producto}" method="post">
+        <!-- campo oculto en el formulario-->
+        <input type="hidden" th:field="*{ID}" />
+        
+        <!-- campos para diligenciar en el formulario-->
+        <label>Nombre:</label>
+        <input type="text" th:field="*{nombre}" placeholder="Nombre del Producto" /><br><br>
+
+        <label>Descripcion:</label>
+        <input type="text" th:field="*{descripcion}" placeholder="Descripcion del Producto" /><br><br>
+
+        <label>Valor Unitario:</label>
+        <input type="number" th:field="*{VlrUnit}" placeholder="Valor Unitario" /><br><br>
+
+        <label>Stock:</label>
+        <input type="number" min="0" th:field="*{stock}" placeholder="Stock" />
+
+        <div>
+            <button type="submit">Guardar</button>
+            <a href="/producto">Cancelar</a>
+        </div>
+    </form>
+
+
+    <footer>
+        <strong>Practica Uno - Taller Lenguajes de Programación 2.</strong>
+        <ul>
+            <li><b>Tecnologías:</b> Java, Spring Boot, Thymeleaf, HTML5, CSS3</li>
+            <li><b>Integrantes:</b> Juanita Galindo E. y Juan E Hoyos M.</li>
+        </ul>
+    </footer>
+</body>
+
+</html>

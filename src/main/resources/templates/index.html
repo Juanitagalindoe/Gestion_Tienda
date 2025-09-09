@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${titulo}"></title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body>
+    <h1 th:text="${titulo}"> </h1>
+    <div class="menu">
+        <a href="/cliente"><button type="button">Gestión de Clientes</button></a>
+        <a href="/producto"><button type="button">Gestión de Productos</button></a>
+        <!--<a href="/factura"><button type="button">Gestión de Facturas</button></a>-->
+    </div>
+
+
+</body>
+
+<footer>
+    <strong>Practica Uno - Taller Lenguajes de Programación 2.</strong>
+    <ul style="list-style: none; padding-left: 0; margin: 10px 0 0 0;">
+        <li><b>Tecnologías:</b> Java, Spring Boot, Thymeleaf, HTML5, CSS3</li>
+        <li><b>Integrantes:</b> Juanita Galindo E. y Juan E Hoyos M.</li>
+    </ul>
+</footer>
+
+</html>
